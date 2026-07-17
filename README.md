@@ -11,6 +11,8 @@
 
 - 👯 I’m looking to collaborate on **Prathiba-LK**
 
+- 👯 I’m looking to collaborate on **SmartBin**
+
 - 💬 Ask me about **HTML,CSS,PHP,SQL**
 
 - 📫 How to reach me **pasindusurath23460@gmail.com**
